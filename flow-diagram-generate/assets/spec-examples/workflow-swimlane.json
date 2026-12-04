@@ -1,0 +1,156 @@
+{
+ "style": "default",
+ "title": "Sample IT support workflow",
+ "subtitle": "Template spec: replace lanes, steps and branches with the user's source",
+ "lanes": [
+  {
+   "id": "user",
+   "label": "User"
+  },
+  {
+   "id": "l1",
+   "label": "Level 1 support"
+  },
+  {
+   "id": "l2",
+   "label": "Level 2 support"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "start",
+   "type": "start",
+   "label": "Issue raised",
+   "lane": "user",
+   "semantic": "input"
+  },
+  {
+   "id": "report",
+   "label": "Report issue",
+   "lane": "user"
+  },
+  {
+   "id": "reg",
+   "label": "Register ticket",
+   "lane": "l1",
+   "icon": "servicenow"
+  },
+  {
+   "id": "diag",
+   "label": "Run L1 diagnosis",
+   "lane": "l1"
+  },
+  {
+   "id": "known",
+   "type": "decision",
+   "label": "Known fix?",
+   "lane": "l1"
+  },
+  {
+   "id": "fix",
+   "label": "Provide solution",
+   "lane": "l1"
+  },
+  {
+   "id": "l2d",
+   "label": "Run L2 diagnosis",
+   "lane": "l2"
+  },
+  {
+   "id": "ok",
+   "type": "decision",
+   "label": "Resolved?",
+   "lane": "user"
+  },
+  {
+   "id": "close",
+   "label": "Close ticket",
+   "lane": "l1",
+   "icon": "servicenow",
+   "semantic": "api"
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "label": "End",
+   "lane": "l1"
+  }
+ ],
+ "edges": [
+  {
+   "from": "start",
+   "to": "report"
+  },
+  {
+   "from": "report",
+   "to": "reg"
+  },
+  {
+   "from": "reg",
+   "to": "diag"
+  },
+  {
+   "from": "diag",
+   "to": "known"
+  },
+  {
+   "from": "known",
+   "to": "fix",
+   "label": "Yes"
+  },
+  {
+   "from": "known",
+   "to": "l2d",
+   "label": "No"
+  },
+  {
+   "from": "fix",
+   "to": "ok"
+  },
+  {
+   "from": "l2d",
+   "to": "ok"
+  },
+  {
+   "from": "ok",
+   "to": "close",
+   "label": "Yes"
+  },
+  {
+   "from": "ok",
+   "to": "diag",
+   "label": "No"
+  },
+  {
+   "from": "close",
+   "to": "end"
+  }
+ ],
+ "stages": [
+  {
+   "label": "Raise",
+   "nodes": [
+    "start",
+    "report"
+   ]
+  },
+  {
+   "label": "Handle",
+   "nodes": [
+    "reg",
+    "diag",
+    "known",
+    "fix",
+    "l2d"
+   ]
+  },
+  {
+   "label": "Close",
+   "nodes": [
+    "ok",
+    "close",
+    "end"
+   ]
+  }
+ ]
+}

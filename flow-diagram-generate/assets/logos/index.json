@@ -1,0 +1,463 @@
+{
+ "note": "Approved logos supplied by the user. Use these before searching online. Do not redraw or recolor. Ambiguous names (for example \"SQL\", \"email\") are deliberately not aliases: ask which engine or app, or follow the logo rules in SKILL.md.",
+ "logos": [
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "aliases": [
+    "azure",
+    "microsoft azure",
+    "azure cloud"
+   ],
+   "category": "cloud",
+   "file": "azure.png",
+   "width": 640,
+   "height": 603,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Azure-Logo.png"
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "aliases": [
+    "mysql"
+   ],
+   "category": "database",
+   "file": "mysql.png",
+   "width": 640,
+   "height": 335,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "MySQL Logo.png"
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "aliases": [
+    "postgres",
+    "postgresql"
+   ],
+   "category": "database",
+   "file": "postgresql.png",
+   "width": 640,
+   "height": 96,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "PostgreSQL-Logo.png"
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "aliases": [
+    "github",
+    "git hub"
+   ],
+   "category": "devops",
+   "file": "github.png",
+   "width": 640,
+   "height": 624,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Github-Logo.png"
+  },
+  {
+   "id": "meta-llama",
+   "name": "Meta (Llama)",
+   "aliases": [
+    "meta",
+    "llama",
+    "meta llama",
+    "llama 3",
+    "llama 3.3",
+    "llama 3.3 70b"
+   ],
+   "category": "ai",
+   "file": "meta-llama.png",
+   "width": 350,
+   "height": 236,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Meta Logo.webp"
+  },
+  {
+   "id": "gemini",
+   "name": "Google Gemini",
+   "aliases": [
+    "gemini",
+    "google gemini"
+   ],
+   "category": "ai",
+   "file": "gemini.png",
+   "width": 640,
+   "height": 145,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Gemini-Logo.png"
+  },
+  {
+   "id": "claude",
+   "name": "Anthropic Claude",
+   "aliases": [
+    "claude",
+    "anthropic",
+    "anthropic claude"
+   ],
+   "category": "ai",
+   "file": "claude.png",
+   "width": 640,
+   "height": 140,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "claude-logo.png"
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "aliases": [
+    "openai",
+    "chatgpt",
+    "gpt",
+    "gpt-4",
+    "gpt-4.1"
+   ],
+   "category": "ai",
+   "file": "openai.png",
+   "width": 320,
+   "height": 317,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "openai-new-logo.webp"
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "aliases": [
+    "zoom"
+   ],
+   "category": "collab",
+   "file": "zoom.png",
+   "width": 451,
+   "height": 104,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Zoom logo.webp"
+  },
+  {
+   "id": "confluence",
+   "name": "Atlassian Confluence",
+   "aliases": [
+    "confluence",
+    "atlassian confluence"
+   ],
+   "category": "collab",
+   "file": "confluence.png",
+   "width": 640,
+   "height": 498,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Confluence-Logo.png"
+  },
+  {
+   "id": "jira",
+   "name": "Atlassian Jira",
+   "aliases": [
+    "jira",
+    "atlassian jira"
+   ],
+   "category": "collab",
+   "file": "jira.png",
+   "width": 400,
+   "height": 156,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "atlassian-jira-logo.png"
+  },
+  {
+   "id": "ibm",
+   "name": "IBM",
+   "aliases": [
+    "ibm"
+   ],
+   "category": "enterprise",
+   "file": "ibm.png",
+   "width": 640,
+   "height": 239,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "IBM Logo.png"
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "aliases": [
+    "oracle",
+    "oracle db"
+   ],
+   "category": "enterprise",
+   "file": "oracle.png",
+   "width": 640,
+   "height": 83,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Oracle-Logo.png"
+  },
+  {
+   "id": "workday",
+   "name": "Workday",
+   "aliases": [
+    "workday"
+   ],
+   "category": "enterprise",
+   "file": "workday.png",
+   "width": 474,
+   "height": 225,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "workday logo.webp"
+  },
+  {
+   "id": "five-below",
+   "name": "Five Below",
+   "aliases": [
+    "five below",
+    "5b",
+    "fivebelow"
+   ],
+   "category": "brand",
+   "file": "five-below.png",
+   "width": 640,
+   "height": 411,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "five below logo.png"
+  },
+  {
+   "id": "salesforce",
+   "name": "Salesforce",
+   "aliases": [
+    "salesforce",
+    "sfdc"
+   ],
+   "category": "enterprise",
+   "file": "salesforce.png",
+   "width": 640,
+   "height": 448,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "salesforce-logo.png"
+  },
+  {
+   "id": "servicenow",
+   "name": "ServiceNow",
+   "aliases": [
+    "servicenow",
+    "service now",
+    "snow",
+    "servicenow itsm"
+   ],
+   "category": "enterprise",
+   "file": "servicenow.png",
+   "width": 640,
+   "height": 99,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "ServiceNow-Logo.jpg"
+  },
+  {
+   "id": "bigquery",
+   "name": "Google BigQuery",
+   "aliases": [
+    "bigquery",
+    "big query",
+    "google bigquery"
+   ],
+   "category": "data",
+   "file": "bigquery.png",
+   "width": 640,
+   "height": 273,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "google-bigquery-logo.webp"
+  },
+  {
+   "id": "airflow",
+   "name": "Apache Airflow",
+   "aliases": [
+    "airflow",
+    "apache airflow"
+   ],
+   "category": "data",
+   "file": "airflow.png",
+   "width": 640,
+   "height": 245,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Apache Airflow logo.png"
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "aliases": [
+    "tableau"
+   ],
+   "category": "data",
+   "file": "tableau.png",
+   "width": 467,
+   "height": 260,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "tableau Logo.webp"
+  },
+  {
+   "id": "power-bi",
+   "name": "Microsoft Power BI",
+   "aliases": [
+    "power bi",
+    "powerbi",
+    "microsoft power bi"
+   ],
+   "category": "microsoft",
+   "file": "power-bi.png",
+   "width": 480,
+   "height": 640,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft-Power-BI-Logo.png"
+  },
+  {
+   "id": "delta-lake",
+   "name": "Delta Lake",
+   "aliases": [
+    "delta lake",
+    "delta",
+    "delta tables",
+    "delta table",
+    "delta log"
+   ],
+   "category": "data",
+   "file": "delta-lake.png",
+   "width": 596,
+   "height": 462,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "delta-lake-logo.png"
+  },
+  {
+   "id": "spark",
+   "name": "Apache Spark",
+   "aliases": [
+    "spark",
+    "apache spark",
+    "pyspark"
+   ],
+   "category": "data",
+   "file": "spark.png",
+   "width": 598,
+   "height": 312,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "apache-spark logo.png"
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "aliases": [
+    "databricks",
+    "azure databricks"
+   ],
+   "category": "data",
+   "file": "databricks.png",
+   "width": 392,
+   "height": 220,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Databricks logo.webp"
+  },
+  {
+   "id": "onedrive",
+   "name": "Microsoft OneDrive",
+   "aliases": [
+    "onedrive",
+    "microsoft onedrive"
+   ],
+   "category": "microsoft",
+   "file": "onedrive.png",
+   "width": 426,
+   "height": 262,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft onedrive logo.webp"
+  },
+  {
+   "id": "power-automate",
+   "name": "Microsoft Power Automate",
+   "aliases": [
+    "power automate",
+    "microsoft power automate"
+   ],
+   "category": "microsoft",
+   "file": "power-automate.png",
+   "width": 640,
+   "height": 520,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "microsoft-power-automate logo.webp"
+  },
+  {
+   "id": "excel",
+   "name": "Microsoft Excel",
+   "aliases": [
+    "excel",
+    "microsoft excel"
+   ],
+   "category": "microsoft",
+   "file": "excel.png",
+   "width": 622,
+   "height": 640,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft-Excel-Logo.png"
+  },
+  {
+   "id": "sharepoint",
+   "name": "Microsoft SharePoint",
+   "aliases": [
+    "sharepoint",
+    "microsoft sharepoint"
+   ],
+   "category": "microsoft",
+   "file": "sharepoint.png",
+   "width": 640,
+   "height": 627,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft-SharePoint-Logo.png"
+  },
+  {
+   "id": "teams",
+   "name": "Microsoft Teams",
+   "aliases": [
+    "teams",
+    "microsoft teams",
+    "ms teams"
+   ],
+   "category": "microsoft",
+   "file": "teams.png",
+   "width": 250,
+   "height": 264,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft_Teams Logo.webp"
+  },
+  {
+   "id": "outlook",
+   "name": "Microsoft Outlook",
+   "aliases": [
+    "outlook",
+    "microsoft outlook"
+   ],
+   "category": "microsoft",
+   "file": "outlook.png",
+   "width": 640,
+   "height": 606,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft_Outlook Logo.webp"
+  },
+  {
+   "id": "copilot",
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "copilot",
+    "microsoft copilot",
+    "m365 copilot"
+   ],
+   "category": "microsoft",
+   "file": "copilot.png",
+   "width": 640,
+   "height": 582,
+   "provenance": "User-supplied approved asset (Brand_Apps_Logo.zip), trimmed and downscaled; not modified otherwise",
+   "original_file": "Microsoft-Copilot.png"
+  }
+ ],
+ "not_available": [
+  "Apache Kafka",
+  "Miro",
+  "Lucid",
+  "Figma",
+  "generic SQL / SQL Server",
+  "AWS service icons",
+  "Azure service icons"
+ ]
+}

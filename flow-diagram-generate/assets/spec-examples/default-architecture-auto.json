@@ -1,0 +1,169 @@
+{
+ "style": "default",
+ "kind": "architecture",
+ "title": "Sample platform architecture",
+ "subtitle": "Template spec (auto layout): replace components, groups and flows with the user's source",
+ "groups": [
+  {
+   "id": "gc",
+   "label": "Client apps",
+   "kind": "container",
+   "members": [
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "id": "gs",
+   "label": "Core services",
+   "kind": "container",
+   "members": [
+    "order",
+    "pay",
+    "catalog",
+    "track"
+   ]
+  },
+  {
+   "id": "ga",
+   "label": "Event-driven services",
+   "kind": "container",
+   "members": [
+    "disp",
+    "notif"
+   ]
+  },
+  {
+   "id": "ge",
+   "label": "Map and messaging providers",
+   "kind": "dashed",
+   "members": [
+    "maps",
+    "push"
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "c1",
+   "label": "Customer app"
+  },
+  {
+   "id": "c2",
+   "label": "Restaurant app"
+  },
+  {
+   "id": "c3",
+   "label": "Delivery partner app"
+  },
+  {
+   "id": "gw",
+   "label": "API gateway",
+   "sub": "Auth and routing"
+  },
+  {
+   "id": "order",
+   "label": "Order service"
+  },
+  {
+   "id": "pay",
+   "label": "Payment service"
+  },
+  {
+   "id": "catalog",
+   "label": "Catalog and search"
+  },
+  {
+   "id": "track",
+   "label": "Delivery tracking"
+  },
+  {
+   "id": "odb",
+   "label": "Orders DB",
+   "row": 0
+  },
+  {
+   "id": "cdb",
+   "label": "Catalog DB",
+   "row": 2
+  },
+  {
+   "id": "bus",
+   "label": "Event bus",
+   "layer": 3,
+   "row": 1
+  },
+  {
+   "id": "disp",
+   "label": "Dispatch",
+   "layer": 4
+  },
+  {
+   "id": "notif",
+   "label": "Notification",
+   "layer": 4
+  },
+  {
+   "id": "pp",
+   "label": "Payment provider",
+   "layer": 3,
+   "row": 3
+  },
+  {
+   "id": "maps",
+   "label": "Maps provider",
+   "layer": 5
+  },
+  {
+   "id": "push",
+   "label": "Push and SMS provider",
+   "layer": 5
+  }
+ ],
+ "edges": [
+  {
+   "from": "gc",
+   "to": "gw"
+  },
+  {
+   "from": "gw",
+   "to": "gs"
+  },
+  {
+   "from": "order",
+   "to": "odb",
+   "label": "Orders"
+  },
+  {
+   "from": "order",
+   "to": "bus"
+  },
+  {
+   "from": "pay",
+   "to": "bus",
+   "label": "Events"
+  },
+  {
+   "from": "catalog",
+   "to": "cdb"
+  },
+  {
+   "from": "pay",
+   "to": "pp",
+   "label": "Charge"
+  },
+  {
+   "from": "bus",
+   "to": "ga"
+  },
+  {
+   "from": "disp",
+   "to": "maps"
+  },
+  {
+   "from": "notif",
+   "to": "push"
+  }
+ ]
+}

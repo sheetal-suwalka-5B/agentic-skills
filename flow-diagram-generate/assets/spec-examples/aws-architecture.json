@@ -1,0 +1,20 @@
+{
+ "style":"aws","kind":"architecture","title":"Sample AWS-style architecture","subtitle":"Template spec: replace nodes, labels and flows with the user's source",
+ "groups":[
+  {"id":"cloud","label":"Platform boundary","kind":"cloud","members":["etl","store","api"]},
+  {"id":"ext","label":"External systems","kind":"dashed","members":["users","crm"]}
+ ],
+ "nodes":[
+  {"id":"users","label":"Business users","glyph":"users","col":0,"row":0},
+  {"id":"crm","label":"Salesforce","icon":"salesforce","col":0,"row":1},
+  {"id":"etl","label":"Databricks","sub":"Processing","icon":"databricks","col":1.4,"row":0},
+  {"id":"store","label":"Delta Lake","icon":"delta-lake","col":2.4,"row":0},
+  {"id":"api","label":"ServiceNow","sub":"Change management","icon":"servicenow","col":1.9,"row":1}
+ ],
+ "edges":[
+  {"from":"users","to":"etl","label":"Requests","badge":1},
+  {"from":"crm","to":"api","label":"Sync","badge":2},
+  {"from":"etl","to":"store","label":"Save","badge":3},
+  {"from":"store","to":"api","route":"vh","label":"Create CR","badge":4}
+ ]
+}

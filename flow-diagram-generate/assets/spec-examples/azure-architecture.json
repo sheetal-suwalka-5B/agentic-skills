@@ -1,0 +1,26 @@
+{
+ "style":"azure","kind":"architecture","title":"Sample Azure-style architecture","subtitle":"Template spec: replace nodes, labels and flows with the user's source",
+ "groups":[
+  {"id":"g1","label":"Ingest","kind":"panel","members":["src","adf"]},
+  {"id":"g2","label":"Process","kind":"panel","members":["dbx","spark"]},
+  {"id":"g3","label":"Store","kind":"panel","members":["delta"]},
+  {"id":"g4","label":"Serve","kind":"panel","members":["pbi","teams"]}
+ ],
+ "nodes":[
+  {"id":"src","label":"Source system","glyph":"database","col":0,"row":0,"card":true},
+  {"id":"adf","label":"Batch files","glyph":"document","col":0,"row":1,"card":true},
+  {"id":"dbx","label":"Databricks","sub":"Transform and route","icon":"databricks","col":1,"row":0,"card":true},
+  {"id":"spark","label":"Apache Spark","icon":"spark","col":1,"row":1,"card":true},
+  {"id":"delta","label":"Delta Lake","sub":"Curated tables","icon":"delta-lake","col":2,"row":0.5,"card":true},
+  {"id":"pbi","label":"Power BI","icon":"power-bi","col":3,"row":0,"card":true},
+  {"id":"teams","label":"Teams","icon":"teams","col":3,"row":1,"card":true}
+ ],
+ "edges":[
+  {"from":"src","to":"dbx","label":"Ingest","badge":1},
+  {"from":"adf","to":"spark","label":"Load","color":"alt"},
+  {"from":"dbx","to":"delta","label":"Write","badge":2},
+  {"from":"spark","to":"delta"},
+  {"from":"delta","to":"pbi","label":"Report","badge":3},
+  {"from":"delta","to":"teams","label":"Notify"}
+ ]
+}
