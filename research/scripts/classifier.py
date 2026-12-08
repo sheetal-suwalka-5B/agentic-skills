@@ -62,7 +62,8 @@ def classify(question: str) -> dict:
     """
     Apply the deterministic routing algorithm:
       - score[S] = count of SIGNALS[S] substrings matched (case-insensitive)
-      - if max(score) >= 2: silent-route to argmax
+      - if max(score) >= 2: silent-route to argmax; ties go to the specialist
+        with the longest matched phrase, then to the alphabetically first name
       - elif max(score) == 1 AND only one specialist scored 1:
           - matched phrase is multi-word (contains a space): silent-route (strong)
           - matched phrase is a bare noun: route_to "ask" + recommended specialist
@@ -84,7 +85,7 @@ def classify(question: str) -> dict:
     recommended = None
 
     if max_score >= 2:
-        route_to = top[0] if len(top) == 1 else _pick_highest_priority(top, scores)
+        route_to = top[0] if len(top) == 1 else _pick_highest_priority(top, matched)
         confidence = f"high ({max_score} signals)"
     elif max_score == 1:
         single_scorers = [s for s, sc in scores.items() if sc == 1]
@@ -118,11 +119,16 @@ def classify(question: str) -> dict:
     }
 
 
-def _pick_highest_priority(candidates: list, scores: dict) -> str:
+def _pick_highest_priority(candidates: list, matched: dict) -> str:
     """When max(score) is tied across specialists, prefer the one with the
-    most specific signals (longest matched phrase across SIGNALS map). This is
-    a tie-breaker; in practice ties at ≥2 are rare."""
-    return sorted(candidates)[0]
+    most specific signals: the longest matched phrase (in characters) among
+    each candidate's matched signals. If that is also tied, pick the candidate
+    whose name sorts first alphabetically, so the outcome stays deterministic.
+    This is a tie-breaker; in practice ties at ≥2 are rare."""
+    return min(
+        candidates,
+        key=lambda s: (-max(len(p) for p in matched[s]), s),
+    )
 
 
 def render_human(result: dict) -> str:

@@ -132,6 +132,8 @@ For each specialist S:
 
 if max(score) >= 2:
   route_to = argmax(score)                  # high confidence — silent route
+                                            # tie: longest matched phrase wins,
+                                            # then alphabetically first name
 elif max(score) == 1 and only one specialist has score 1:
   if the matched phrase is multi-word (contains a space):
     route_to = that specialist              # strong phrase — silent route
